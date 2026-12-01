@@ -20,8 +20,9 @@
       "description": "Windows desktop GUI built on Microsoft MarkItDown with offline multilingual PaddleOCR (PP-OCRv6 ONNX) to convert PDFs, Office docs, web pages and images to Markdown."
     },
     {
-      "repo": "Social-Web-Capture",
-      "description": "Chrome Manifest V3 extension for social & web competitive capture with visual cropping and automated PowerPoint, Excel, and PDF reporting."
+      "repo": "NovaTune",
+      "language": "JavaScript",
+      "description": "NovaTune PC Suite — Windows 10/11 desktop app (Electron) bundling PC cleanup & optimization, a Driver Updater via Windows Update, an advanced Uninstaller and file recovery tools."
     },
     {
       "repo": "Koda.AI",

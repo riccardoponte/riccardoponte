@@ -35,6 +35,7 @@ I love turning complex workflows into fast, practical software — from multi-ag
 
 - 🤖 **AI & Multi-Agent Systems**: Built **OmniPitch** (multi-agent live match broadcast with real-time grounding verification) and **TRIDENT** (multi-agent AI red-teaming accelerator mapped to OWASP LLM Top 10 & MITRE ATLAS) during Microsoft hackathons.
 - 🧩 **Automation & DevTools**: Created **Flowpilot** (VS Code extension combining browser action recording with GitHub Copilot Agent + Playwright MCP for automated QA reports) and **MarkItDown Desktop** (offline multilingual OCR + document-to-Markdown GUI).
+- 🖥️ **Windows Desktop**: Built **NovaTune PC Suite** (Electron app for PC cleanup & optimization, driver updates via Windows Update, advanced uninstaller and file recovery).
 - 🌐 **Web, Extensions & PWAs**: Shipped **ASIN Hunter** (Chrome/Edge extension on the Chrome Web Store), **WARFIT** (Workout & Food Tracker PWA), and interactive client-side tools like **Image Studio**.
 - 📱 **Android Systems (Kotlin)**: Engineered rootless native utilities like **App Uninstaller Pro** (embedded local ADB engine over TLS 1.3) and **Connector Firewall** (per-app Wi-Fi/mobile data control).
 - 🌱 **Always shipping**: Experimenting at the intersection of **AI agents, clean UX, and everyday automation**.
@@ -98,11 +99,11 @@ I love turning complex workflows into fast, practical software — from multi-ag
 </tr>
 <tr>
 <td width="50%" align="center" valign="middle">
-  <a href="https://github.com/riccardoponte/Social-Web-Capture">
+  <a href="https://github.com/riccardoponte/NovaTune">
     <picture>
-      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-Social-Web-Capture-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/card-Social-Web-Capture-light.svg">
-      <img src="assets/card-Social-Web-Capture-dark.svg" width="420" alt="Social-Web-Capture">
+      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-NovaTune-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-NovaTune-light.svg">
+      <img src="assets/card-NovaTune-dark.svg" width="420" alt="NovaTune">
     </picture>
   </a>
 </td>
