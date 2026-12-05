@@ -2,9 +2,9 @@
   "_comment": "Featured repos matching pinned profile repositories, in display order.",
   "projects": [
     {
-      "repo": "trident---MSFT-Global-Intern-Hackaton",
+      "repo": "Media-Transcriber",
       "language": "Python",
-      "description": "TRIDENT — Black-box multi-agent AI red-teaming accelerator mapped to OWASP LLM Top 10 & MITRE ATLAS, built on Copilot SDK, Microsoft Foundry and PyRIT."
+      "description": "Windows desktop app that transcribes audio & video fully offline with a bundled Whisper large-v3-turbo model: timestamped TXT/SRT/VTT/Markdown output, VAD and video frame sheets."
     },
     {
       "repo": "Flowpilot-VS-Code",

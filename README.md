@@ -35,7 +35,7 @@ I love turning complex workflows into fast, practical software — from multi-ag
 
 - 🤖 **AI & Multi-Agent Systems**: Built **OmniPitch** (multi-agent live match broadcast with real-time grounding verification) and **TRIDENT** (multi-agent AI red-teaming accelerator mapped to OWASP LLM Top 10 & MITRE ATLAS) during Microsoft hackathons.
 - 🧩 **Automation & DevTools**: Created **Flowpilot** (VS Code extension combining browser action recording with GitHub Copilot Agent + Playwright MCP for automated QA reports) and **MarkItDown Desktop** (offline multilingual OCR + document-to-Markdown GUI).
-- 🖥️ **Windows Desktop**: Built **NovaTune PC Suite** (Electron app for PC cleanup & optimization, driver updates via Windows Update, advanced uninstaller and file recovery).
+- 🖥️ **Windows Desktop**: Built **NovaTune PC Suite** (Electron app for PC cleanup & optimization, driver updates via Windows Update, advanced uninstaller and file recovery) and **Media Transcriber** (offline audio/video transcription with a bundled Whisper model).
 - 🌐 **Web, Extensions & PWAs**: Shipped **ASIN Hunter** (Chrome/Edge extension on the Chrome Web Store), **WARFIT** (Workout & Food Tracker PWA), and interactive client-side tools like **Image Studio**.
 - 📱 **Android Systems (Kotlin)**: Engineered rootless native utilities like **App Uninstaller Pro** (embedded local ADB engine over TLS 1.3) and **Connector Firewall** (per-app Wi-Fi/mobile data control).
 - 🌱 **Always shipping**: Experimenting at the intersection of **AI agents, clean UX, and everyday automation**.
@@ -59,11 +59,11 @@ I love turning complex workflows into fast, practical software — from multi-ag
 <table>
 <tr>
 <td width="50%" align="center" valign="middle">
-  <a href="https://github.com/riccardoponte/trident---MSFT-Global-Intern-Hackaton">
+  <a href="https://github.com/riccardoponte/Media-Transcriber">
     <picture>
-      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-trident---MSFT-Global-Intern-Hackaton-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/card-trident---MSFT-Global-Intern-Hackaton-light.svg">
-      <img src="assets/card-trident---MSFT-Global-Intern-Hackaton-dark.svg" width="420" alt="TRIDENT">
+      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-Media-Transcriber-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-Media-Transcriber-light.svg">
+      <img src="assets/card-Media-Transcriber-dark.svg" width="420" alt="Media-Transcriber">
     </picture>
   </a>
 </td>
