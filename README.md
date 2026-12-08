@@ -108,11 +108,11 @@ I love turning complex workflows into fast, practical software — from multi-ag
   </a>
 </td>
 <td width="50%" align="center" valign="middle">
-  <a href="https://github.com/riccardoponte/Koda.AI">
+  <a href="https://github.com/riccardoponte/KODA-APP-MOBILE-NO-DEV-">
     <picture>
-      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-Koda.AI-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/card-Koda.AI-light.svg">
-      <img src="assets/card-Koda.AI-dark.svg" width="420" alt="Koda.AI">
+      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-KODA-APP-MOBILE-NO-DEV--dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-KODA-APP-MOBILE-NO-DEV--light.svg">
+      <img src="assets/card-KODA-APP-MOBILE-NO-DEV--dark.svg" width="420" alt="Koda AI">
     </picture>
   </a>
 </td>
